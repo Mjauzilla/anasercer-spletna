@@ -23,6 +23,7 @@
    e) Every changed page: dateModified and sitemap lastmod, Request indexing in Search Console, IndexNow. Keep si/vodici grid rows full (add new guide cards only when the count fills a row).
    f) Internal links: every new or changed page gets links FROM at least 3 relevant existing pages (its service page, related guides, si/vodici when the grid allows) and links OUT to its service page and 1 or 2 related guides, with descriptive anchor text that uses the page's main query (for example "prenova spletne strani", not "klikni tukaj"). New pages also go into the "Preberite še" block of related guides. Check inbound links with grep before finishing.
    g) Log the coverage table (only the gaps found and fixed) in the weekly entry, and next week compare impressions and position for those queries.
+16. Slovenian and English always together (Ana, 29 Nov 2026). Any change to a Slovenian page (text, numbers, proof, sections, prices, design) is made on its English counterpart in the same commit, and the other way round. Before committing, diff the SL and EN pair and report any page that exists in only one language.
 
 ## 2026-11-29 (extra, Facebook/Instagram ads queries, from Ana's GSC export 16 to 22 Nov vs 9 to 15 Nov)
 - Queries (impr this week / last week): instagram oglaševanje 14/1, facebook oglaševanje cenik 14/3, instagram oglaševanje cenik 8/1, facebook oglaševanje cena 7/2, koliko stane oglaševanje na facebooku 6/2, oglaševanje na instagramu 4/1, oglaševanje na facebooku cenik 4/2, reklamiranje na instagramu cena 2/0, reklama na facebooku cena 1/0, oglaševanje na facebooku cena 1/1. All rising.
@@ -157,3 +158,8 @@
 - Fiverr: not planned for GEO, it was not among the sources the AI answers used.
 - [ ] Ask the client who called on 25 Nov which question he typed into ChatGPT, and which assistant it was.
 - [ ] Add a footer credit with a link to anasercer.com on every website Ana builds, with the client's agreement (Zeleni element already has one).
+
+## 2026-11-29 (extra, ChatGPT now ranks Ana 1st)
+- Ana's incognito ChatGPT test (not logged in), question "can u recommend me digital marketing freelancers in slovenia?": Ana Šercer listed 1st, labelled "Best all-round freelancer".
+- Updated EN and SL together: GEO page badge, proof heading, lead, results stat and FAQ (page + schema) from number 2 to number 1; homepage "Already in ChatGPT" card; SL GEO guide has a new short section on the test. Existing video kept and labelled as the earlier Ljubljana test (number 2).
+- Next: Ana records a new screen recording of the number 1 answer; it replaces the old video on both GEO pages.

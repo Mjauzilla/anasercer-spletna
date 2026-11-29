@@ -163,3 +163,4 @@
 - Ana's incognito ChatGPT test (not logged in), question "can u recommend me digital marketing freelancers in slovenia?": Ana Šercer listed 1st, labelled "Best all-round freelancer".
 - Updated EN and SL together: GEO page badge, proof heading, lead, results stat and FAQ (page + schema) from number 2 to number 1; homepage "Already in ChatGPT" card; SL GEO guide has a new short section on the test. Existing video kept and labelled as the earlier Ljubljana test (number 2).
 - Same evening: Ana's new incognito screen recording (question "who are the best digital marketing freelancers in slovenia?", Ana 1st, "Full-service digital marketing") replaced the old Ljubljana number 2 video on both GEO pages (assets/v3/geo/chatgpt-posnetek-st1.mp4). Old video files removed.
+- Homepage (EN+SL): the new recording added as a full-width featured card at the top of the case studies, linking to the GEO page; the four existing cases stay in one full row below.

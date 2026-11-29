@@ -21,7 +21,8 @@
    c) Commercial queries need a page that converts, not only an article: for queries like "prenova spletne strani" or "izdelava ...", the page must show the price, a real example from Ana's work (for example the Mad Matcha before and after), and the free-call button. Never state a price Ana has not set (example: webshop redesigns have no fixed price, it depends on the shop).
    d) Queries with no fitting section ("kako", "zastonj", "analiza") get their own H2 or FAQ on the page that ranks for them.
    e) Every changed page: dateModified and sitemap lastmod, Request indexing in Search Console, IndexNow. Keep si/vodici grid rows full (add new guide cards only when the count fills a row).
-   f) Log the coverage table (only the gaps found and fixed) in the weekly entry, and next week compare impressions and position for those queries.
+   f) Internal links: every new or changed page gets links FROM at least 3 relevant existing pages (its service page, related guides, si/vodici when the grid allows) and links OUT to its service page and 1 or 2 related guides, with descriptive anchor text that uses the page's main query (for example "prenova spletne strani", not "klikni tukaj"). New pages also go into the "Preberite še" block of related guides. Check inbound links with grep before finishing.
+   g) Log the coverage table (only the gaps found and fixed) in the weekly entry, and next week compare impressions and position for those queries.
 
 ## 2026-11-29 (extra, Facebook/Instagram ads queries, from Ana's GSC export 16 to 22 Nov vs 9 to 15 Nov)
 - Queries (impr this week / last week): instagram oglaševanje 14/1, facebook oglaševanje cenik 14/3, instagram oglaševanje cenik 8/1, facebook oglaševanje cena 7/2, koliko stane oglaševanje na facebooku 6/2, oglaševanje na instagramu 4/1, oglaševanje na facebooku cenik 4/2, reklamiranje na instagramu cena 2/0, reklama na facebooku cena 1/0, oglaševanje na facebooku cena 1/1. All rising.
@@ -29,6 +30,7 @@
 - Split: si/koliko-stane-oglasevanje-na-facebooku-in-instagramu now leans Facebook: title "Facebook oglaševanje: cenik in cena 2026", description starts "Facebook oglaševanje cenik in cena 2026", H2 "Facebook oglaševanje cenik in cena na kratko", new FAQ "Kakšen je cenik za oglaševanje na Facebooku?" (page + schema), link to the new Instagram guide. H1 and URL unchanged.
 - NEW guide si/instagram-oglasevanje ("Instagram oglaševanje: cena in cenik 2026"): cenik table, how it works, "Reklamiranje na Instagramu: cena glede na format" (reels/stories 9:16, one version per placement), Promoviraj vs Ads Manager, when it pays off, 6 FAQs with schema incl. who-answer. This was planned guide 1 for the 30 Nov run, so the 30 Nov run writes only the SEO price guide plus one more topic from the queries.
 - si/meta-oglasevanje now has a "Vodiči o oglaševanju" block linking both guides (it had no link to the FB guide before).
+- Internal links added later the same day: si/ugodna-spletna-stran links to prenova; si/druzbena-omrezja and si/koliko-stane-digitalni-marketing link to the Instagram guide; the digital marketing price guide links to the Facebook guide.
 - si/vodici NOT updated on purpose: it has 12 cards in a 3-column grid. Add the Instagram card together with the two guides of the 30 Nov run (15 cards, full rows).
 - Sitemaps and llms.txt updated. GSC Request indexing confirmed for si/instagram-oglasevanje (was "URL is unknown to Google") and the Facebook guide; IndexNow pinged for both plus si/meta-oglasevanje.
 

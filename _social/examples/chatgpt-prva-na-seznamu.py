@@ -32,8 +32,8 @@ def stat(i,kind,lab,num,txt,src):
     tracked(d,W/2,y+60,src,F['monosm'],MUTE,2)
     save(im,i)
 
-stat(2,'loop',"Vsak teden","900 mio","ljudi uporablja ChatGPT.","Vir: OpenAI, februar 2026")
-stat(3,'plain',"Namesto Googla","1 od 4","uporabnikov najprej vpraša ChatGPT.","Vir: Adobe, raziskava v ZDA, 2025")
+stat(2,'loop',"V Sloveniji","38 %","Slovencev že uporablja orodja, kot je ChatGPT.","Vir: SURS, 2025")
+stat(3,'plain',"Orodje št. 1","83 %","slovenskih uporabnikov AI izbere ChatGPT.","Vir: FDV, Univerza v Ljubljani, 2025")
 stat(4,'loop',"Nove stranke","36 %","uporabnikov je tam\nodkrilo novo znamko.","Vir: Adobe, raziskava v ZDA, 2025")
 
 # 5 concrete actions

@@ -28,7 +28,7 @@ Read this before making any post for Ana's own brand. Reference: `reference/07-s
 - The grid alternates backgrounds (light / green / brown). This file covers the **light** version. For green or brown posts, keep the same cursor, brackets, counter and type, and change only the background and text colours.
 
 ## Statistics
-When a post makes a claim about AI or search behaviour, back it with a real, sourced number (big coral number slide, source in small mono under it, e.g. `Vir: OpenAI, februar 2026`). Search for current figures first; say when a survey is from another country (e.g. ZDA).
+When a post makes a claim about AI or search behaviour, back it with a real, sourced number (big coral number slide, source in small mono under it, e.g. `Vir: OpenAI, februar 2026`). Search for current figures first; say when a survey is from another country (e.g. ZDA). Prefer Slovenian data first (SURS, Eurostat for Slovenia, FDV UL Center za družboslovno informatiko): Ana's audience is Slovenian and global numbers feel less relevant to them.
 
 ## Prices
 Check current prices on anasercer.com before putting a price on a slide (Nov 2026: websites from 300 €, not 250 €).

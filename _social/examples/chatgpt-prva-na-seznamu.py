@@ -1,17 +1,16 @@
-import sys; sys.path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..'))
+import sys, os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from ana_post import *
 from PIL import ImageFilter
-import os
-OUT='/home/claude/posts/chatgpt4'; os.makedirs(OUT,exist_ok=True); T=6
+OUT='/home/claude/posts/chatgpt5'; os.makedirs(OUT,exist_ok=True); T=6
 def save(im,i): im.save(f'{OUT}/slide{i}.png')
 
-# 1 cover: question + answer
+# 1 cover
 im,d=frame(0,T)
 src=Image.open('/mnt/user-data/uploads/d40f91f4-image.png').convert('RGB')
 q=src.crop((880,10,1660,125)); q=q.resize((int(q.width*.85),int(q.height*.85)),Image.LANCZOS)
 a=src.crop((80,500,1010,1015)); aw=840; a=a.resize((aw,int(a.height*aw/a.width)),Image.LANCZOS)
 cw=900; cp=26; ch=cp+q.height+16+a.height+cp
-f=F['h3']; hh=headline_h(d,"Vprašala sem ChatGPT.",f)+headline_h(d,"Prva na seznamu.",f)
+f=F['h3']; hh=headline_h(d,"Vprašala sem ChatGPT.",f)*2
 y=centre_y(hh+36+ch)-30
 y=headline(d,y,"Vprašala sem ChatGPT.",GREEN,f); y=headline(d,y,"Prva na seznamu.",CORAL,f)+36
 cx=(W-cw)//2
@@ -21,22 +20,36 @@ d.rounded_rectangle([cx,y,cx+cw,y+ch],26,fill=(0,0,0))
 im.paste(q,(int(cx+cw-cp-q.width+6),int(y+cp))); im.paste(a,(int(cx+(cw-aw)/2),int(y+cp+q.height+16)))
 save(im,1)
 
-def slide(i,kind,lab,g,c,txt=None):
+BIG=font(800,210)
+def stat(i,kind,lab,num,txt,src):
     im,d=frame(i-1,T,kind)
-    h=(92 if lab else 0)+headline_h(d,g)+headline_h(d,c)+((40+body_h(d,txt)) if txt else 0)
+    th=headline_h(d,txt,F['h3'],820)
+    h=92+BIG.size*0.95+30+th+50+30
     y=centre_y(h)
-    if lab: y=label(d,y+30,lab)-30
-    y=headline(d,y,g,GREEN); y=headline(d,y,c,CORAL)
-    if txt: body(d,y+40,txt)
+    y=label(d,y+30,lab)-30
+    tracked(d,W/2,y+BIG.size*0.78,num,BIG,CORAL,-BIG.size*0.05); y+=BIG.size*0.95+30
+    y=headline(d,y,txt,GREEN,F['h3'],820)
+    tracked(d,W/2,y+60,src,F['monosm'],MUTE,2)
     save(im,i)
 
-slide(2,'loop',None,"Stranke vse pogosteje","vprašajo AI.","AI ne pokaže 10 povezav, ampak nekaj imen.")
-slide(3,'plain',"Nasvet 01","Objavite","cene.","»Pokličite za ponudbo« AI-ju ne pove ničesar.")
-slide(4,'plain',"Nasvet 02","Odgovorite na","vprašanja strank.","Tista, ki jih slišite vsak teden.")
-slide(5,'loop',"Nasvet 03","Naj vas omenjajo","tudi drugi.","Google profil, imeniki, mnenja strank.")
+stat(2,'loop',"Vsak teden","900 mio","ljudi uporablja ChatGPT.","Vir: OpenAI, februar 2026")
+stat(3,'plain',"Namesto Googla","1 od 4","uporabnikov najprej vpraša ChatGPT.","Vir: Adobe, raziskava v ZDA, 2025")
+stat(4,'plain',"Nove stranke","36 %","uporabnikov je prek ChatGPT odkrilo novo znamko.","Vir: Adobe, raziskava v ZDA, 2025")
 
+# 5 how, pills
+im,d=frame(4,T,'loop')
+t1,t2="Kako vas AI","začne priporočati?"
+f=F['h2']; ph=96; gap=22
+h=headline_h(d,t1,f)+headline_h(d,t2,f)+50+3*ph+2*gap
+y=centre_y(h)
+y=headline(d,y,t1,GREEN,f); y=headline(d,y,t2,CORAL,f)+50
+for t in ["Objavite cene","Odgovorite na vprašanja","Bodite omenjeni drugje"]:
+    pill(d,y,t,700,ph); y+=ph+gap
+save(im,5)
+
+# 6 CTA
 im,d=frame(5,T)
-f=F['h2']; h=headline_h(d,"Vas AI že",f)+headline_h(d,"priporoča?",f)+40+45+50+100
+f=F['h2']; h=headline_h(d,"Vas AI že",f)*2+40+45+50+100
 y=centre_y(h)
 y=headline(d,y,"Vas AI že",GREEN,f); y=headline(d,y,"priporoča?",CORAL,f)
 body(d,y+40,"Preverim brezplačno",mono=True,color=MUTE)

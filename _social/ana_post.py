@@ -28,6 +28,26 @@ def background():
     rgb = np.stack([v, v, v - shade * 0.15], -1).astype(np.uint8)
     return Image.fromarray(rgb, "RGB")
 
+def catmull(p, n=10):
+    out = []
+    p = [p[0]] + p + [p[-1]]
+    for i in range(1, len(p) - 2):
+        p0, p1, p2, p3 = p[i - 1], p[i], p[i + 1], p[i + 2]
+        for k in range(n):
+            t = k / n; t2, t3 = t * t, t * t * t
+            out.append(tuple(0.5 * (2 * p1[j] + (-p0[j] + p2[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * t2
+                                     + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * t3) for j in (0, 1)))
+    out.append(p[-2]); return out
+
+def stamp(d, pts, r, S):
+    # smooth round stroke: stamp discs densely along the path
+    import math as _m
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        n = max(1, int(_m.hypot(x1 - x0, y1 - y0) * S / (r / 3)))
+        for k in range(n):
+            x = (x0 + (x1 - x0) * k / n) * S; y = (y0 + (y1 - y0) * k / n) * S
+            d.ellipse([x - r, y - r, x + r, y + r], fill=CORAL + (255,))
+
 def wave_y(x): return 1164 - 50 * math.sin(2 * math.pi * x / 1080)
 
 def cursor(im, kind="plain"):
@@ -41,19 +61,22 @@ def cursor(im, kind="plain"):
             x = pts[i][0] / S
             a = int(255 * min(1, max(0, (x - 0) / 420)) ** 1.3)
             d.line([pts[i], pts[i + 1]], fill=CORAL + (a,), width=sw)
-    else:
+    elif kind != "loop":
         d.line(pts, fill=CORAL + (255,), width=sw, joint="curve")
         for p in (pts[0], pts[-1]): d.ellipse([p[0] - sw / 2, p[1] - sw / 2, p[0] + sw / 2, p[1] + sw / 2], fill=CORAL)
     if kind == "loop":
-        # teardrop loop rising from the wave around x=290
-        loop = []
-        for t in np.linspace(0, 1, 120):
-            ang = math.pi / 2 + t * 2 * math.pi * 0.92
-            r = 70
-            cx, cy = 292, 1032
-            loop.append(((cx + r * math.cos(ang + math.pi)) * S, (cy - r * math.sin(ang + math.pi)) * S))
-        tail = [(250 * S, wave_y(250) * S), (268 * S, 1100 * S)]
-        d.line(tail + loop[::-1] + [(318 * S, 1124 * S), (345 * S, wave_y(345) * S)], fill=CORAL + (255,), width=sw, joint="curve")
+        # one continuous stroke: wave -> loop (rises right, over the top, down the left, crosses itself)
+        # -> dips a little below the wave and blends back into it by x~800. Traced from reference slide 02.
+        d.rectangle([0, 0, W * S, H * S], fill=(0, 0, 0, 0))
+        d2 = ImageDraw.Draw(lay)
+        lay.paste((0, 0, 0, 0), [0, 0, W * S, H * S])
+        ctrl = [(x, wave_y(x)) for x in range(-10, 200, 15)] + [(232, 1113),
+            (266, 1108), (300, 1102), (338, 1078), (360, 1032), (352, 988), (318, 962), (278, 958),
+            (242, 974), (222, 1010), (226, 1052), (248, 1088), (282, 1114), (330, 1131), (390, 1145), (450, 1158)]
+        ctrl += [(x, wave_y(x) + 22 * max(0.0, 1 - (x - 450) / 350) ** 2 + (19 if x < 450 else 0))
+                 for x in range(500, W + 20, 25)]
+        dense = catmull(ctrl, 14)
+        stamp(d2, dense, sw / 2, S)
     if kind == "end":
         sx, sy = 870, wave_y(870)
         c = []

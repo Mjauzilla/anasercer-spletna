@@ -6,7 +6,7 @@ Read this before making any post for Ana's own brand. Reference: `reference/07-s
 - The coral line at the bottom is the **cursor**, Ana's signature element. It must be on **every slide**.
 - It has **the same wave on every slide**: `y = 1164 - 50*sin(2*pi*x/1080)`, 11 px stroke, coral `#E85D3F`. Because it starts and ends at the same height, the slides join into one continuous line when you swipe.
 - **Cover (slide 1):** the line fades in from the left (`kind="start"`), so the cursor "starts". This must match the cover of every other post in the grid.
-- **Middle slides:** plain wave. On some of them (in the reference, slides 2 and 5) the line makes a small **loop** above the wave at about x=290 (`kind="loop"`).
+- **Middle slides:** plain wave. On some of them (in the reference, slides 2 and 5) the line makes a small **loop** (`kind="loop"`). The loop is ONE continuous stroke traced from reference slide 02: the line rises from the wave at x~230, goes up the right side, over the top (y~958), down the left side, crosses itself at about (280,1112), dips a little below the wave and blends back into it by x~800. Never draw it as a separate circle stuck onto the wave (Ana flagged that as broken).
 - **Last slide:** the line ends in a small **curl going up to a dot** at about (910, 1150), so the cursor "stops" (`kind="end"`).
 - Text never overlaps the line: keep content between y=160 and y=1060.
 
@@ -26,6 +26,9 @@ Read this before making any post for Ana's own brand. Reference: `reference/07-s
 - Copy addresses the reader formally ("vi": Vaša, Pokažite, Pišite mi). Slovenian quotes »...«. No name on slides, only anasercer.com.
 - No em dashes in captions or slides.
 - The grid alternates backgrounds (light / green / brown). This file covers the **light** version. For green or brown posts, keep the same cursor, brackets, counter and type, and change only the background and text colours.
+
+## Statistics
+When a post makes a claim about AI or search behaviour, back it with a real, sourced number (big coral number slide, source in small mono under it, e.g. `Vir: OpenAI, februar 2026`). Search for current figures first; say when a survey is from another country (e.g. ZDA).
 
 ## Prices
 Check current prices on anasercer.com before putting a price on a slide (Nov 2026: websites from 300 €, not 250 €).

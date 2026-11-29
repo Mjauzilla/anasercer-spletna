@@ -34,7 +34,7 @@ def stat(i,kind,lab,num,txt,src):
 
 stat(2,'loop',"Vsak teden","900 mio","ljudi uporablja ChatGPT.","Vir: OpenAI, februar 2026")
 stat(3,'plain',"Namesto Googla","1 od 4","uporabnikov najprej vpraša ChatGPT.","Vir: Adobe, raziskava v ZDA, 2025")
-stat(4,'loop',"Nove stranke","36 %","uporabnikov je v ChatGPT odkrilo novo znamko.","Vir: Adobe, raziskava v ZDA, 2025")
+stat(4,'loop',"Nove stranke","36 %","uporabnikov je tam\nodkrilo novo znamko.","Vir: Adobe, raziskava v ZDA, 2025")
 
 # 5 concrete actions
 im,d=frame(4,T,'plain')

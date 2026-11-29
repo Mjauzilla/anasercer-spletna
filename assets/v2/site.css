@@ -373,3 +373,6 @@ p{margin:0 0 16px}
 @media (max-width:440px){.why-panel{grid-template-columns:1fr}.why-item:nth-child(n){grid-column:auto}}
 @keyframes whyrise{from{opacity:.001;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.why-item{animation:none}}
+
+/* about-photo badge: keep inside the photo, never clipped (29 Nov 2026) */
+.about-photo .badge{position:absolute!important;left:auto!important;right:18px;bottom:18px;white-space:nowrap;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}

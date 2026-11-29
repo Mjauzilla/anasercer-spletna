@@ -41,9 +41,9 @@ im,d=frame(4,T,'plain')
 t1,t2="Kaj lahko naredite","že ta teden?"
 f=F['h3']
 rows=[("01","Objavite cene.","»Od 49 €« pove več kot »pokličite za ponudbo«."),
-      ("02","Odgovorite na vprašanja.","5 vprašanj, ki jih stranke postavljajo vsak teden."),
-      ("03","Uredite Google profil.","Do konca izpolnjen, s fotografijami in mnenji strank."),
-      ("04","Preverite se v ChatGPT.","Vprašajte ga tako, kot bi vas iskala stranka.")]
+      ("02","Odgovorite na vprašanja.","Na 5 vprašanj, ki jih stranke zastavljajo najpogosteje."),
+      ("03","Uredite Google profil.","Izpolnite vse podatke, dodajte fotografije in mnenja."),
+      ("04","Preverite v ChatGPT.","Vprašajte ga tako, kot bi ga vprašala stranka.")]
 TT=font(700,38); DT=font(400,28); NF=font(400,30,True)
 rh=128; gap=16; cw=900; cx=(W-cw)/2
 h=headline_h(d,t1,f)+headline_h(d,t2,f)+40+len(rows)*rh+(len(rows)-1)*gap

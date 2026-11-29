@@ -19,7 +19,7 @@
 - NEW guide si/instagram-oglasevanje ("Instagram oglaševanje: cena in cenik 2026"): cenik table, how it works, "Reklamiranje na Instagramu: cena glede na format" (reels/stories 9:16, one version per placement), Promoviraj vs Ads Manager, when it pays off, 6 FAQs with schema incl. who-answer. This was planned guide 1 for the 30 Nov run, so the 30 Nov run writes only the SEO price guide plus one more topic from the queries.
 - si/meta-oglasevanje now has a "Vodiči o oglaševanju" block linking both guides (it had no link to the FB guide before).
 - si/vodici NOT updated on purpose: it has 12 cards in a 3-column grid. Add the Instagram card together with the two guides of the 30 Nov run (15 cards, full rows).
-- Sitemaps and llms.txt updated.
+- Sitemaps and llms.txt updated. GSC Request indexing confirmed for si/instagram-oglasevanje (was "URL is unknown to Google") and the Facebook guide; IndexNow pinged for both plus si/meta-oglasevanje.
 
 ## 2026-11-29 (extra, Ana's request: rebuild si/prenova-spletne-strani as a lead page)
 - Why: Ana's Search Console screenshot (28 days, filtered to this page): 2 clicks, 59 impressions, CTR 3.4%, average position 68.8. Queries: prenova spletne strani 2 clicks / 19 impr; nova spletna stran kako 0/9; prenova spletnih strani 0/6; nove spletne strani analiza 0/6; prenova spletne trgovine 0/4; prenovo spletne strani 0/4; nova spletna stran zastonj 0/4; prenova strani 0/2; nova spletna stran leta 0/2; nova spletna stran 0/1. Impressions started around 21 Nov and are rising.

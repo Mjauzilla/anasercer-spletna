@@ -34,17 +34,27 @@ def stat(i,kind,lab,num,txt,src):
 
 stat(2,'loop',"Vsak teden","900 mio","ljudi uporablja ChatGPT.","Vir: OpenAI, februar 2026")
 stat(3,'plain',"Namesto Googla","1 od 4","uporabnikov najprej vpraša ChatGPT.","Vir: Adobe, raziskava v ZDA, 2025")
-stat(4,'plain',"Nove stranke","36 %","uporabnikov je prek ChatGPT odkrilo novo znamko.","Vir: Adobe, raziskava v ZDA, 2025")
+stat(4,'loop',"Nove stranke","36 %","uporabnikov je v ChatGPT odkrilo novo znamko.","Vir: Adobe, raziskava v ZDA, 2025")
 
-# 5 how, pills
-im,d=frame(4,T,'loop')
-t1,t2="Kako vas AI","začne priporočati?"
-f=F['h2']; ph=96; gap=22
-h=headline_h(d,t1,f)+headline_h(d,t2,f)+50+3*ph+2*gap
-y=centre_y(h)
-y=headline(d,y,t1,GREEN,f); y=headline(d,y,t2,CORAL,f)+50
-for t in ["Objavite cene","Odgovorite na vprašanja","Bodite omenjeni drugje"]:
-    pill(d,y,t,700,ph); y+=ph+gap
+# 5 concrete actions
+im,d=frame(4,T,'plain')
+t1,t2="Kaj lahko naredite","že ta teden?"
+f=F['h3']
+rows=[("01","Objavite cene.","»Od 49 €« pove več kot »pokličite za ponudbo«."),
+      ("02","Odgovorite na vprašanja.","5 vprašanj, ki jih stranke postavljajo vsak teden."),
+      ("03","Uredite Google profil.","Do konca izpolnjen, s fotografijami in mnenji strank."),
+      ("04","Preverite se v ChatGPT.","Vprašajte ga tako, kot bi vas iskala stranka.")]
+TT=font(700,38); DT=font(400,28); NF=font(400,30,True)
+rh=128; gap=16; cw=900; cx=(W-cw)/2
+h=headline_h(d,t1,f)+headline_h(d,t2,f)+40+len(rows)*rh+(len(rows)-1)*gap
+y=centre_y(h)-20
+y=headline(d,y,t1,GREEN,f); y=headline(d,y,t2,CORAL,f)+40
+for n,t,dt in rows:
+    d.rounded_rectangle([cx,y,cx+cw,y+rh],24,fill=(255,255,255),outline=(220,220,215),width=3)
+    d.text((cx+40,y+rh/2),n,font=NF,fill=CORAL,anchor="lm")
+    d.text((cx+110,y+30),t,font=TT,fill=GREEN,anchor="la")
+    d.text((cx+110,y+80),dt,font=DT,fill=MUTE,anchor="la")
+    y+=rh+gap
 save(im,5)
 
 # 6 CTA

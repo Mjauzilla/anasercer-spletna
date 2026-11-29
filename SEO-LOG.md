@@ -138,6 +138,7 @@
   3. Add the social media question to the list of services where Ana is NOT yet named and track it weekly until she is.
 
 ## TO-DO for Ana (parked, bring up in each weekly run until done)
+- [ ] ONA VE expert directory (onave.si, network of women experts for media): profile submitted 29 Nov 2026, waiting for admin approval. No website link field (text mention "anasercer.com" in bio only, contact via form), so value is a brand mention for AI answers plus possible media quotes. When approved: log the profile URL here, add it to sameAs in the Person JSON-LD on all pages, and check the profile text is live.
 - [ ] Ask three past clients for LinkedIn recommendations, one per service (social media, website, SEO or GEO). Ask them to name the service and the result. Message templates in SL and EN were written out in the chat on 23 Nov 2026. Parked by Ana on 23 Nov: she does not want to ask for more favours right now.
 - [ ] Google Business Profile video verification (needs a phone with a working camera).
 - [ ] Bing Places: enter the verification code when it arrives by post.

@@ -18,7 +18,7 @@
 - Rebuilt on the same URL (title, H1, schema changed, URL unchanged): title "Prenova spletne strani in spletne trgovine od 300 € | Ana Šercer"; hero with price and free call; Mad Matcha before/after widget as a webshop redesign case; interactive 6-sign self test with a free call CTA (answers "analiza"); "Brezplačna analiza spletne strani" offer, 4 checks; Vanja testimonial; 4-step process; sections for webshop redesign, new website in 5 steps, "zastonj"; price cards; 9 FAQs (who-answer, webshop price after free analysis (Ana: depends on shop state and products, no fixed price), old site stays live during build, free analysis). Service + Article + FAQ + Breadcrumb schema. Calendly links tagged utm_campaign=prenova.
 - Fixed: "cene so orientacijske" was still on this page twice, now "Cene so končne".
 - Internal links: si/izdelava-spletnih-strani links to it from the "Stran je zastarela" card, rows text and si/vodici card updated. Sitemaps lastmod 2026-11-29, llms.txt updated.
-- To do: Request indexing in GSC for si/prenova-spletne-strani, IndexNow ping. Watch: position for "prenova spletne strani" and "prenova spletne trgovine", Calendly bookings with utm_campaign=prenova.
+- Done 29 Nov: GSC Request indexing confirmed ("Indexing requested", priority crawl queue), IndexNow pinged from Ana's Chrome. Webshop price removed from the page at Ana's request (depends on shop state and number of products). Watch: position for "prenova spletne strani" and "prenova spletne trgovine", Calendly bookings with utm_campaign=prenova.
 
 ## 2026-11-24 (extra, website keywords: "poceni / ugodna spletna stran", Ljubljana)
 - Why: Google Ads clicks for the main website terms cost 3 € or more, Meta brought no leads, so Ana wants organic reach for website-making searches.

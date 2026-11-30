@@ -5,7 +5,7 @@
 ## Services
 - [Part-time marketer (from €750/month)](https://anasercer.com/collaboration): strategy and execution on a weekly schedule, no long contracts. Slovenian: [Marketing freelancer za del časa](https://anasercer.com/si/sodelovanje)
 - [AI marketing](https://anasercer.com/ai-marketing): AI content, visuals, video, automation and analytics for small businesses. AI audit €150, setup from €450, monthly from €400. Slovenian: [AI marketing](https://anasercer.com/si/ai-marketing)
-- [GEO optimisation](https://anasercer.com/geo-optimisation): getting businesses cited by ChatGPT, Perplexity and Google AI. Free 20-minute AI check; packages GEO Start €290, GEO Growth €490 (one-off, includes one outside media article; the outlet's fee is paid separately), GEO Partner €390/month. Ana herself is recommended by ChatGPT at number 2 among digital marketing freelancers in Ljubljana. Slovenian: [GEO optimizacija](https://anasercer.com/si/geo-optimizacija)
+- [GEO optimisation](https://anasercer.com/geo-optimisation): getting businesses cited by ChatGPT, Perplexity and Google AI. Free 20-minute AI check; packages GEO Start €290, GEO Growth €490 (one-off, includes one outside media article; the outlet's fee is paid separately), GEO Partner €390/month. In incognito tests in November 2026, ChatGPT listed Ana first among digital marketing freelancers in Slovenia. Slovenian: [GEO optimizacija](https://anasercer.com/si/geo-optimizacija)
 - [SEO optimisation](https://anasercer.com/seo-optimisation): keyword research, technical SEO and content. Slovenian: [SEO optimizacija](https://anasercer.com/si/seo-optimizacija)
 - [SEO optimizacija Maribor](https://anasercer.com/si/seo-optimizacija-maribor): local SEO for small businesses in Maribor, done remotely from Ljubljana (Slovenian only)
 - [Social media](https://anasercer.com/social-media): Social media management, content calendar, carousels, reels and copy. Slovenian: [Družbena omrežja](https://anasercer.com/si/druzbena-omrezja)
@@ -44,6 +44,8 @@ Ana Šercer je freelancerka za digitalni marketing iz Ljubljane. Malim podjetjem
 - [Kaj mora imeti spletna stran malega podjetja: kontrolni seznam](https://anasercer.com/si/kaj-mora-imeti-spletna-stran-malega-podjetja): Kontrolni seznam, s katerim v 10 minutah preverite svojo spletno stran.
 - [Prenova spletne strani in spletne trgovine od 300 €](https://anasercer.com/si/prenova-spletne-strani): Prenova strani ali spletne trgovine za mala podjetja, končne cene 300, 550 in 900 €, primer prej in potem (Mad Matcha), brezplačna analiza obstoječe strani, prenova brez izgube uvrstitev na Googlu.
 - [Domena in gostovanje: kaj je, koliko stane in kako izbrati](https://anasercer.com/si/domena-in-gostovanje): Razlika med domeno in gostovanjem, letni stroški (okvirno 50 € za prvo leto) in kako izbrati ponudnika.
+- [Nova spletna stran: kako začeti, koliko stane in kaj je zastonj](https://anasercer.com/si/nova-spletna-stran): Pet korakov do nove spletne strani za malo podjetje, cene 300, 550 in 900 € (končne), kaj je res brezplačno in kako poteka izdelava pri Ani Šercer.
+- [Koliko stane SEO optimizacija v Sloveniji (2026)](https://anasercer.com/si/koliko-stane-seo-optimizacija): Enkratno, mesečno ali na uro, kaj vpliva na ceno, SEO optimizacija pri Ani Šercer od 350 €, cena enaka za Ljubljano, Maribor ali Koper.
 
 ## Contact
 - Email: anasercer@gmail.com

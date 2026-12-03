@@ -26,6 +26,7 @@
 Ana Šercer je freelancerka za digitalni marketing iz Ljubljane. Malim podjetjem v Sloveniji pomaga z marketingom za del časa (od 750 € na mesec), GEO optimizacijo za ChatGPT in AI iskalnike, AI marketingom, SEO optimizacijo, družbenimi omrežji, Meta oglasi, video vsebinami in izdelavo spletnih strani (od 300 €, končna cena). Ugodna spletna stran za malo podjetje pri Ani Šercer stane 300 €.
 
 ## Results
+- Mad Matcha (Japanese matcha brand, Slovenia): online shop redesigned on WordPress and WooCommerce, live since 2 December 2026. Case study: https://anasercer.com/mad-matcha-online-shop-redesign (Slovenian: https://anasercer.com/si/mad-matcha-prenova-spletne-trgovine)
 - SpinaliS (ergonomic chairs, Slovenia): cited by ChatGPT one day after publishing a GEO-optimised article.
 - FirstClass: +80% organic traffic after launching two WordPress sites.
 - xpate (fintech): −40% cost per acquisition with 3x more monthly leads.

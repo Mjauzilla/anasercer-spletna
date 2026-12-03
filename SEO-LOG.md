@@ -35,7 +35,7 @@
 - Internal links: all 5 widget pages link to the case study under the widget; the case study links to prenova, izdelava, the price guide and the "kaj mora imeti" guide (EN: website-development, SEO, GEO). si/vodici not changed (grid rows stay full).
 - Sitemaps (lastmod for the 5 pages, 2 new URLs with hreflang) and llms.txt (Results) updated.
 - Same day, GEO: added a who-answer FAQ for redesign queries (page + schema) to both case study pages, linking to the service page.
-- Homepage (EN+SL): Mad Matcha added as a second full-width featured card in the case studies, linking to the case study; the four cases stay in one full row.
+- Homepage (EN+SL), at Ana's request: Mad Matcha is a normal case card (not featured), FirstClass and xpate cards removed. Row is now Mad Matcha, Zeleni element, SpinaliS in 3 columns.
 - Indexing 3 Dec: IndexNow pinged from Ana's Chrome for the 2 new URLs and the 5 widget pages. Google Request indexing hit the daily quota ("Quota exceeded"), so it is still open.
 - TO DO next run (needs Chrome): Request indexing in Search Console for the 2 new URLs and the 5 changed pages, IndexNow ping. assets/v3/cases/madmatcha-potem.jpg is still the old tall capture (used only in the prenova Article schema): replace with a fresh full-page capture.
 - Ana posted the before/after on Instagram, Facebook and LinkedIn on 3 Dec 2026. Ask her to add the case study link to the LinkedIn post.

@@ -31,7 +31,7 @@ Read this before making any post for Ana's own brand. Reference: `reference/07-s
 When a post makes a claim about AI or search behaviour, back it with a real, sourced number (big coral number slide, source in small mono under it, e.g. `Vir: OpenAI, februar 2026`). Search for current figures first; say when a survey is from another country (e.g. ZDA). Prefer Slovenian data first (SURS, Eurostat for Slovenia, FDV UL Center za družboslovno informatiko): Ana's audience is Slovenian and global numbers feel less relevant to them.
 
 ## Prices
-Check current prices on anasercer.com before putting a price on a slide (Nov 2026: websites from 300 €, not 250 €).
+Check current prices on anasercer.com before putting a price on a slide (Nov 2026: websites from 390 €, raised from 300 € on 7 Dec 2026).
 
 ## Usage
 ```python

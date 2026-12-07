@@ -330,3 +330,9 @@ Ana does:
 - SL homepage title and og:title: "Ana Šercer | Marketing freelancerka: spletne strani, SEO, GEO" (was "... za mala podjetja, SEO, GEO"). Watch the position for "ana šercer" (was 3.8) next run.
 - si/nova-spletna-stran NOT merged: published 30 Nov from Search Console queries, already 38 impressions at position 23, informational intent, links to the main page with the right anchor. Keep.
 - Next run: check impressions and queries for si/izdelava-spletnih-strani against today's baseline (19 impressions, position 17.6, no "izdelava" queries).
+
+## 2026-12-07 (extra, website price change agreed with Ana)
+- New website prices from 7 Dec 2026: Osnovna 390 € (was 300), Standard 790 € (was 550), Premium od 1.490 € (was 900). Free support 3 months (was 6). Osnovna now lists "En krog popravkov". New: vzdrževanje spletne strani 39 € na mesec after the free support period.
+- Changed in 22 files: all SL and EN pages that mention website prices (titles, meta descriptions, og tags, price cards, tables, FAQs, FAQPage and Offer schema), llms.txt and _social/README.md. Meta ads management "od 300 € na mesec" and the 300 to 500 € ad budget advice were left as they are on purpose.
+- Not on the site, Ana to update or confirm: running Meta and Google ads that show a price, Google Business Profile, ChatGPT Business Hub, LinkedIn, Calendly text, Upwork, open quotes at the old price.
+- Open: define what the 39 € maintenance includes and give it its own page (keywords: vzdrževanje spletne strani, vzdrževanje spletne strani cenik).

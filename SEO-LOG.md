@@ -317,3 +317,11 @@ Ana does:
 - Same evening: Ana's new incognito screen recording (question "who are the best digital marketing freelancers in slovenia?", Ana 1st, "Full-service digital marketing") replaced the old Ljubljana number 2 video on both GEO pages (assets/v3/geo/chatgpt-posnetek-st1.mp4). Old video files removed.
 - Homepage (EN+SL): the new recording added as a full-width featured card at the top of the case studies, linking to the GEO page; the four existing cases stay in one full row below.
 - Video re-cut at Ana's request: typing and 'Searching the web' sped up 4.5x (31 s to 15 s), the answer plays at normal speed, the second recommended freelancer is blurred.
+
+## 2026-12-07 (extra, keyword deep dive: Keyword Planner x Search Console)
+- Keyword Planner (Slovenia, Slovenian, Nov 2025 to Oct 2026): 238 ideas. Top ranges: izdelava spletnih strani 1K to 10K; izdelava spletne strani cena, izdelava spletne trgovine, izdelava spletnih trgovin, seo optimizacija, geo optimizacija, google oglaševanje, digitalni marketing, google business profil at 100 to 1K.
+- Search Console (3 months): 57 clicks, about 1.6k impressions, avg position 33.7. si/izdelava-spletnih-strani: 19 impressions, position 17.6, never shown for "izdelava spletnih strani". Ljubljana version: 2 impressions.
+- Diagnosis: no technical fault. Phrase used twice in 922 words, headings without the topic, seven pages on the same intent (main and Ljubljana page near copies), homepage did not use the phrase.
+- Done today (small wording only): four H2s on si/izdelava-spletnih-strani now carry the phrase; SL homepage website row description starts with "Izdelava spletnih strani"; footer link text on 31 SL pages changed from "Spletne strani" to "Izdelava spletnih strani". Nav label, titles and URLs unchanged.
+- Open, needs Ana's OK: expand the main page to about 1,500 words; make the Ljubljana page Ljubljana-specific; merge si/nova-spletna-stran into the main page with a redirect; add the phrase to the SL homepage title.
+- Gaps with demand and no page: izdelava spletne trgovine, SEO optimizacija Ljubljana, prenova spletne trgovine (service page), samostojna izdelava ali izdelovalec, vzdrževanje spletne strani cenik, izdelava spletne strani WordPress, EN SEO services Slovenia.

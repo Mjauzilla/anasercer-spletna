@@ -202,8 +202,56 @@
 - Link or mention action of the week: Google Business Profile verification plus first review (from the AI SOURCES list, strongest source for question 6).
 - Planned for 7 Dec (first Monday: also monthly audit and technical check): focus service websites. Guide 1 (websites): "Izdelava spletne strani za s.p. in obrtnike v Ljubljani: freelancer ali agencija" if the Ljubljana question is still 0 of 3, data: AI question 6 plus "izdelava spletnih strani ljubljana" page with 1 impr pos 5. Guide 2: "AI marketing za mala podjetja: kdo pomaga in koliko stane" (AI check 1 of 3) or "Optimizacija za ChatGPT: kako začeti" ("geo optimizacija za chatgpt" 12 impr pos 62, "optimizacija za chatgpt" 8 / 49). Compare the queries answered today.
 
+## 2026-12-07 (weekly run, first Monday: monthly audit and technical check included)
+- Conditions: Search Console and Bing numbers from the APIs (keys staged from Ana's computer, deleted after the run). Links, Page indexing, Sitemaps, Generative AI report, AI control, Bing AI Performance and PageSpeed read in Ana's Chrome. The cloud session HAD push access this time (git push from the session clone). Full plugin audit skill not run; the Step 4 crawl was done instead.
+- Google, last 28 days (9 Nov to 6 Dec): 31 clicks, 1,265 impressions, CTR 2.5%, position 40.9. Same period one week earlier: 23 / 669 / 3.4% / 43.2. Last 7 days: 13 clicks, 631 impressions, position 36.6 (week before: 8 / 364 / 47.2). 3 months: 57 clicks, 1,591 impressions, position 33.7. 116 queries (was 70).
+- Page indexing: 40 indexed (was 35), 26 not indexed (redirect 11, crawled not indexed 6, duplicate without canonical 5, alternate canonical 2, 404 1, discovered 1). Crawled, not indexed includes three guides: si/kaj-je-geo-optimizacija, si/ai-v-marketingu-malega-podjetja, si/marketing-freelancer-ali-agencija. Discovered, not indexed: si/spinalis-priporocilo-v-chatgpt. Sitemap last read 6 Dec, 38 pages, Success.
+- Links: 28 external links from 3 sites (zelenielement.si 24, 2ip.io 3, 2ip.ru 1), unchanged for the third week. Internal 111.
+- Google Generative AI features: 28 days 41 impressions, 1 click; 3 months 49 impressions (30 Nov: 29). Pages (28 days): /si/ 16, / 7, /about 7, /si/koliko-stane-digitalni-marketing 7, /si/instagram-oglasevanje 2, /si/prenova-spletne-strani 2, /social-media 2, /ai-marketing 1, /geo-optimisation 1, /seo-optimisation 1, /si/meta-oglasevanje 1, /si/o-meni 1, referral-erik.pdf 1. Still no impressions for si/izdelava-spletnih-strani, website-development, si/ugodna-spletna-stran, the Ljubljana page.
+- Search Console AI control (Settings, Search generative AI): Include. Read only.
+- Bing (API): 0 clicks, 12 impressions in total (30 Nov: 10), no query, page or link rows. AI Performance (Chrome, 3 months): 0 citations, 0 cited pages, no grounding queries. Topics Portfolio tab not shown, so no opportunity queries. IndexNow total before this run: 57 URLs.
+- PageSpeed mobile: /si/ 92 (LCP 3.1 s, CLS 0, TBT 0), /si/izdelava-spletnih-strani 99 (LCP 0.9 s). Both flag a total page weight of about 9.5 MB and render-blocking requests; the home LCP image is discovered late. Not changed this run (see proposals).
+- AI answer check: ChatGPT logged out (built-in browser of the Claude desktop app, no account, fresh chat per run), 7 Dec about 10:00. Website questions and Q7 to Q11 three runs each; Q1 to Q3 one run each (3 of 3 in both earlier weeks). Perplexity skipped again (sign-in wall).
+  - Q1: 1 of 1, 1st. Others: Ana Banovac (Malt), Marta Namačinski (LinkedIn). Q2: 1 of 1, 1st ("Best all-round freelancer"). Others: Aleš Prijatelj, Stefan Petrićević (Toptal), Monika Pjevac (Fiverr Pro). Q3: 1 of 1, 1st. Others: Barbara Bralić Jagrič, Petra Bališ, Tanja Ciglarič.
+  - Q4: 3 of 3, 1st (last week 3 of 3). Others: Maruša Vrečar, SiteBy, Adsoft, Heila studio, Niklas Gomišček, Ajda Zajc, STRUO. Image cards from Behance, Dribbble, Awwwards and a Primerjam.si list.
+  - Q5: 2 of 3 (last week 3 of 3). In the missed run the answer was built from map listings (GENAU, MEDIASITE6, Webless, Splet99). Named 1st in the other two, cites si/ugodna-spletna-stran.
+  - Q6: 0 of 3 (last week 0 of 3). Still only Google Business listings with ratings and a map: noviSplet (5.0, 52 reviews), CNJ Digital (4.9, 21), DWEB (5.0, 31), Vektor (5.0, 20), Dominatus (5.0, 37), Kreatik, Madwise, Spletnik.
+  - Q6b: 3 of 3, 1st (last week 3 of 3). Others: Adis Hatić, Ajda Zajc, Jure Rozman (Codeable), Niklas Gomišček, STRUO, Nika Koren, Myrka.
+  - Q7 social: 3 of 3, positions 2, 2, 1 (last week 3 of 3, 1st). Eva Kostevc (Nisem agencija) 1st twice.
+  - Q8 Meta ads: 3 of 3, 1st (3 of 3). Q9 SEO: 3 of 3, positions 2, 2, 3 (3 of 3); Aleš Prijatelj 1st every time (Clutch profile, 19 Google reviews). Q10 GEO: 3 of 3 (2 of 3). Q11 AI marketing: 0 of 3 (1 of 3). Named: Marketing malih podjetij, KeyKeyAI, Goodish, UMIQ, ALRA, PROBULL, Creativum, NUMEDIA.
+  - Brand question: accurate, says she builds WordPress websites (from 300 €), lists all prices. Shows the Gmail address. Still says Sortlist has no reviews.
+  - Photo: never her own in any run; a different person in at least 7 answers (Ana Šerić, Ana Laura Sevčnikar, Ana Ribar, Tina Sračnjek, a JuDesign portrait).
+- SERVICES SCOREBOARD (AI rate this week / last week; best GSC query; guides linking to the service page):
+  - Websites: Q4 3/3 (3/3), Q5 2/3 (3/3), Q6 0/3 (0/3), Q6b 3/3 (3/3); "nova spletna stran podjetja" pos 21.9, 14 impr; 7 guides.
+  - Part-time marketing: 3/3 at one run each (9/9); "digitalni marketing cene" pos 25.3; 2 guides.
+  - Social media: 3/3 (3/3); no query yet; 1 guide.
+  - Meta ads: 3/3 (3/3); "reklamiranje na instagramu cena" pos 22.4, "facebook oglaševanje" pos 22.2; 2 guides.
+  - SEO: 3/3 (3/3); "seo agencija slovenija" pos 5.2, "seo optimizacija cena" pos 37.4 with 32 impr; 8 guides.
+  - GEO: 3/3 (2/3); "geo optimizacija" pos 26.1, "geo optimizacija za chatgpt" pos 46.2 with 24 impr; 5 guides.
+  - AI marketing: 0/3 (1/3); no query yet; 1 guide.
+- CURRENT PRIORITY status: Q4, Q5 and Q6b pass, Q6 fails. Still week 0 of 2. Q6 cannot be fixed on the site: it needs a verified Google Business Profile with reviews.
+- Long-question queries (3 months): 8+ words regex 2 rows, so the 6+ words regex was also used (3 rows); question regex 9 rows. Answered this week:
+  - "katero podjetje mi priporočaš za seo optimizacijo v sloveniji?" 1 impr, pos 11, si/seo-optimizacija: new FAQ (SL and EN, with schema).
+  - "koliko stane ena spletna stran" 2 impr, pos 24, si/koliko-stane-spletna-stran: new FAQ.
+  - "kaj je geo optimizacija" 1 impr, pos 49, si/geo-optimizacija: FAQ existed, now links to the guide.
+- Last week's answered queries: "katera agencija ponuja seo in geo optimizacijo" 3 impr, pos 72.3 (no change); "koliko stane izdelava spletne strani" 1 impr, pos 91 (same); "koliko stane postavitev spletne strani" 2 impr, pos 83.5 (was 1 / 87); "kateri paket digitalnega marketinga..." 4 impr, pos 3.2 (was 1 / 1); "koliko stane oglaševanje na facebooku" 20 impr, pos 36.6 (was 13 / 38.2). No clicks on any yet.
+- Coverage gaps fixed (rule 15): si/nova-spletna-stran ("nova spletna stran zastonj" 12 impr pos 45.1, "najcenejša" 9 / 55, "podjetja" 14 / 21.9: summary bullet and two FAQs); si/instagram-oglasevanje ("reklamiranje na instagramu cena" 19 / 22.4, "oglaševanje preko instagrama" 6 / 54: description and two FAQs); si/koliko-stane-digitalni-marketing ("digitalni marketing cena" 16 / 27.6: description, direct lead, FAQ); si/koliko-stane-seo-optimizacija ("seo optimizacija cena" 32 / 37.4, "seo optimizacija cene" 19 / 42.8, "cena seo optimizacije" 16 / 48: title "SEO optimizacija cena 2026: koliko stane v Sloveniji", description, H2, FAQ); si/prenova-spletne-strani ("prenova spletnih trgovin" 5 / 41.4: FAQ). Skipped: "digitalni marketing cijena" (Croatian), "vsebinski marketing cena" (Ana has no price for it), "digitalni marketing plača / zarada" (salary intent).
+- AI gap, AI marketing (Q11 0 of 3): si/ai-marketing and ai-marketing: first FAQ worded exactly like the question, lead opens with "Sem Ana Šercer, freelancerka iz Ljubljane, in delam AI marketing za mala podjetja", descriptions and Service schema (Slovenia, small businesses, all three offers), link to the AI guide. H1 unchanged.
+- NEW guides, both in SL and EN with hreflang pairs:
+  - si/izdelava-spletne-strani-za-sp-ljubljana + website-for-sole-traders-ljubljana (websites). Data: AI question 6 at 0 of 3 two weeks in a row; Ljubljana page 2 impr pos 16; "nova spletna stran podjetja" 14 impr pos 21.9. Firsthand: her prices, process, Mad Matcha and Zeleni element, and her own weekly ChatGPT test for the Ljubljana question.
+  - si/optimizacija-za-chatgpt + chatgpt-optimisation-how-to-start (GEO). Data: "geo optimizacija za chatgpt" 24 impr pos 46.2, "optimizacija za chatgpt" 8 / 49. Firsthand: dated table of her own ChatGPT test log, 23 Nov to 7 Dec.
+- Refreshed: si/ugodna-spletna-stran (Q5 slipped to 2 of 3): lead, Q5 answer reworded, two firsthand FAQs (her 4-step process, sites she built). Slovenian only.
+- Internal links: guide 1 from si/izdelava-spletnih-strani, the Ljubljana page, si/ugodna-spletna-stran, three guides and si/vodici; guide 2 from si/geo-optimizacija, two GEO guides and si/vodici; English guides from website-development, geo-optimisation, seo-optimisation and each other. si/vodici now 18 cards (two guides plus the Mad Matcha case study). website-development: "Prices are indicative" changed to "Prices are final" to match the Slovenian page and Ana's rule.
+- Audit items done: 2 (homepage H1 gives crawlers one sentence, rotating words aria-hidden; keyword strip already was), 3 (Pricing, How I think and guide FAQ labels are real H2s on 31 files, same look), 4 (contextual SEO or GEO links in 4 guides), 7 (all JSON-LD parses, existing hreflang pairs point back).
+- Monthly crawl (44 pages): one H1 everywhere, unique titles and descriptions, no broken internal links, no images without alt, no em dashes. Fixed 8 meta descriptions over 160 characters. Open: privacy.html and si/zasebnost.html are not in the sitemaps (left out on purpose until Ana says otherwise); referral PDFs are linked but live only on the server, not in the repo; 18 Slovenian pages still have no English version (rule 18 backlog). robots.txt allows all listed AI crawlers.
+- LinkedIn draft (article plus short post) for guide 1: private Notion page "LinkedIn osnutek: Spletna stran za s.p. v Ljubljani: freelancer ali agencija?" https://app.notion.com/p/42ffb91f104e81fc9d31f7e514928fa0 . It says openly that Ana is not in the Ljubljana answers and that her Google profile is unverified; she may want to soften that.
+- Publish and submit: see the end of this entry in the next run's notes if anything failed; details were reported to Ana on 7 Dec.
+- Proposals: (1) Ana does: Google Business Profile video verification, category "Website designer", first review from Vanja; question 6 names only listings with 20 to 52 reviews. (2) Ana does: one clear portrait named ana-sercer.jpg on LinkedIn, Google profile, Sortlist, Omisli; ChatGPT shows another person's photo. (3) Ana does: Sortlist review from one client. (4) I do: guide "Prenova spletne trgovine" and the AI marketing guide next week. (5) I do: English versions of the website pages (Ljubljana, ugodna, prenova) from the rule 18 backlog. (6) I do, if Ana agrees: eyebrow line "AI marketing za mala podjetja" in the AI marketing H1; lighter home page (9.5 MB, compress video and images). (7) Ana decides: a price for content marketing, so the site can answer "vsebinski marketing cena".
+- Link or mention action of the week: Google Business Profile verification plus first review (AI SOURCES top item, the only source behind question 6).
+- Planned for 14 Dec: focus service websites. Guide 1 (websites): "Prenova spletne trgovine: kdaj, kako in koliko časa traja" ("prenova spletne trgovine" 18 impr pos 41.5, "prenova spletnih trgovin" 5 / 41.4; firsthand: Mad Matcha timeline). Guide 2: "AI marketing za mala podjetja: kdo pomaga in koliko stane" (AI check 0 of 3, was 1 of 3). Reserve: "SEO optimizacija Ljubljana" ("google seo ljubljana" 16 impr pos 49.4, "seo ljubljana" 13 / 69.2, "seo optimizacija ljubljana" 6 / 64.5). Compare this week's answered queries and coverage fixes.
+
 ## AI SOURCES (third-party pages AI answers cite when they name freelancers; rule 13)
-- Google Business listings with ratings (map results): type directory/reviews; cited for Q6 (Ljubljana websites), Q2, Q9. Ana: profile exists, unverified, 0 reviews. Next step: Ana verifies by video and collects reviews. TOP PRIORITY.
+- Google Business listings with ratings (map results): type directory/reviews; cited for Q6 (Ljubljana websites, 0 of 3 again on 7 Dec, and one Q5 run), Q2, Q9. Ana: profile exists, unverified, 0 reviews. Next step: Ana verifies by video and collects reviews. TOP PRIORITY.
 - spejevc.si/izvajalci/marketing-in-oglasevanje: directory; Q8, Q7. Ana: listed (24 Nov), already cited for her. Keep profile current.
 - sortlist.com: directory; brand question. Ana: live profile, 0 reviews. Next: one client review.
 - clutch.co/profile (Aleš Prijatelj): review site; Q9. Ana: rejected 29 Nov, appeal open.
@@ -215,17 +263,26 @@
 - codeable.io (Jure Rozman): marketplace; Q6b. Low priority.
 - marketingmalihpodjetij.si, failagainfailbetter.com, vitoportfolio.com, freelancerka.si, digitala.si, magicmarketing.si: competitors' own sites, nothing to do.
 - rankvio.com, bergantseo.si, seo-praktik.si, segentic.dev (price article): competitors' own sites or blogs; segentic.dev price article is a possible mention: ask to be included.
+- flisko.si/blog/geo-agencije-slovenija-primerjava: best-of comparison list on a competitor's blog; Q10 (2 runs, 7 Dec). Ana: not confirmed on it. Next: read the list, ask to be added only if it lists freelancers.
+- primerjam.si "13 najboljših ponudnikov za izdelavo spletne strani" lists: best-of list / marketplace; Q4 image card (7 Dec). Ana: not on it (pay per lead, she said not now). Revisit if Q4 drops.
+- malt.com (Ana Banovac): marketplace; Q1 (25 Nov, 7 Dec). Ana: no profile, on her to-do.
+- toptal.com (Stefan Petrićević), pro.fiverr.com (Monika Pjevac): marketplaces; Q2. Low priority.
+- Dribbble, Awwwards: portfolio; image cards in Q4, Q5, Q6b (7 Dec). Ana: no profile. Do together with Behance.
+- New competitor sites seen 7 Dec (nothing to do): siteby.si, adsoft.si, heila.studio, marusavrecar.si, zajc.site, adishatic.com, nika-koren.com, myrka.si, balis.si, seopro.si, timblazic.dev, geooptimizacija.si, idealabs.si, alra.si, creativum.si.
 - GEO list (web-center.si, flisko.si, numedia.si, amoenos, spletnipartner.si, red-orbit.si): agencies' own GEO pages.
 
 ## AUDIT TO-DO (Claude SEO plugin audit, 26 Nov 2026)
 I do:
 - [x] 1. /si/ vs /si/?v=2: DONE 30 Nov 2026, both serve the same current page, no old file in the repo.
-- [ ] 2. Homepage H1 (EN and SI): one clean sentence for crawlers, rotating words aria-hidden, keyword strip aria-hidden.
-- [ ] 3. Turn "Pricing / Cenik", "How I think / Kako razmišljam" and "Pogosta vprašanja / FAQ" labels into real H2 headings without changing the look.
-- [ ] 4. Contextual links to /si/seo-optimizacija or /si/geo-optimizacija in every guide that mentions SEO, GEO or AI search.
+- [x] 2. Homepage H1 (EN and SI): DONE 7 Dec 2026, one clean sentence for crawlers, rotating words aria-hidden; keyword strip was already aria-hidden.
+- [x] 3. Section labels as real H2 headings: DONE 7 Dec 2026 (31 files; FAQ labels on service pages stay, a real H2 follows them).
+- [x] 4. Contextual SEO or GEO links in guides: DONE 7 Dec 2026.
 - [x] 5. Ljubljana page checked and made more local: DONE 30 Nov 2026. Maribor page waits for Ana's decision.
 - [x] 6. Small fixes: DONE 30 Nov 2026.
-- [ ] 7. JSON-LD valid on every page (changed pages checked 30 Nov) and hreflang pairs in the page head.
+- [x] 7. JSON-LD valid on every page and existing hreflang pairs point back: DONE 7 Dec 2026. Pages without an English version have no hreflang yet (rule 18 backlog).
+- [ ] 8. (7 Dec audit) Home pages weigh about 9.5 MB on mobile: compress the video and large images, preload the LCP image. Ask Ana before touching the video.
+- [ ] 9. (7 Dec audit) Three guides are "Crawled, currently not indexed" (kaj-je-geo-optimizacija, ai-v-marketingu-malega-podjetja, marketing-freelancer-ali-agencija): add firsthand content and more internal links, then request indexing.
+- [ ] 10. (7 Dec audit) Decide with Ana whether privacy pages go into the sitemaps and whether the referral PDFs should be indexable.
 Ana does:
 - [ ] Decide on the Maribor page: real local content or merge into /si/seo-optimizacija with a 301.
 - [ ] Profiles: Sortlist done, Clutch rejected (appeal), DesignRush and Twine still open; list web design on each.
